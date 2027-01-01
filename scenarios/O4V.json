@@ -1,0 +1,1609 @@
+{
+  "ProblemName": "O4V - Zm\u011Bny v pr\u016Fb\u011Bhu 4 t\u00FDdn\u016F (28 dn\u016F)",
+  "DayCount": 28,
+  "StartWeekday": "Monday",
+  "Config": {
+    "Mode": "Limit",
+    "SolutionLimit": 1,
+    "TimeoutSeconds": 10,
+    "WorkerCount": 16,
+    "MaxStoredSolutions": 1000,
+    "LogDirectory": null
+  },
+  "Certifications": [],
+  "Doctors": [
+    {
+      "Id": 0,
+      "Name": "Adam",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Barbora",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 2,
+      "Name": "Cyril",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Unavailable"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 3,
+      "Name": "David",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 4,
+      "Name": "Eva",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 5,
+      "Name": "Filip",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 6,
+      "Name": "Gabriela",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 7,
+      "Name": "Hana",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 8,
+      "Name": "Ivan",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ],
+        [
+          "Available",
+          "Preferred"
+        ]
+      ]
+    },
+    {
+      "Id": 9,
+      "Name": "Jana",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ],
+        [
+          "Preferred",
+          "Available"
+        ]
+      ]
+    }
+  ],
+  "DayRequirements": [
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 3,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 2,
+        "RequiredCertifications": {}
+      }
+    }
+  ],
+  "Rules": [
+    {
+      "Type": "MaxOneShiftPerDay",
+      "DoctorId": null,
+      "DoctorIdB": null,
+      "Value": 0,
+      "StartDay": 0,
+      "EndDay": 0,
+      "ShiftFilter": null,
+      "PartnerIds": null,
+      "ActiveDays": null
+    },
+    {
+      "Type": "MaxShifts",
+      "DoctorId": 3,
+      "DoctorIdB": null,
+      "Value": 8,
+      "StartDay": 0,
+      "EndDay": 27,
+      "ShiftFilter": null,
+      "PartnerIds": null,
+      "ActiveDays": null
+    },
+    {
+      "Type": "CannotWorkTogether",
+      "DoctorId": 4,
+      "DoctorIdB": 5,
+      "Value": 0,
+      "StartDay": 0,
+      "EndDay": 0,
+      "ShiftFilter": null,
+      "PartnerIds": null,
+      "ActiveDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "Type": "MaxConsecutiveWorkDays",
+      "DoctorId": 6,
+      "DoctorIdB": null,
+      "Value": 3,
+      "StartDay": 0,
+      "EndDay": 0,
+      "ShiftFilter": null,
+      "PartnerIds": null,
+      "ActiveDays": null
+    },
+    {
+      "Type": "MinShifts",
+      "DoctorId": 7,
+      "DoctorIdB": null,
+      "Value": 1,
+      "StartDay": 0,
+      "EndDay": 6,
+      "ShiftFilter": "Day",
+      "PartnerIds": null,
+      "ActiveDays": null
+    },
+    {
+      "Type": "MinShifts",
+      "DoctorId": 7,
+      "DoctorIdB": null,
+      "Value": 1,
+      "StartDay": 7,
+      "EndDay": 13,
+      "ShiftFilter": "Day",
+      "PartnerIds": null,
+      "ActiveDays": null
+    },
+    {
+      "Type": "MinShifts",
+      "DoctorId": 7,
+      "DoctorIdB": null,
+      "Value": 1,
+      "StartDay": 14,
+      "EndDay": 20,
+      "ShiftFilter": "Day",
+      "PartnerIds": null,
+      "ActiveDays": null
+    },
+    {
+      "Type": "MinShifts",
+      "DoctorId": 7,
+      "DoctorIdB": null,
+      "Value": 1,
+      "StartDay": 21,
+      "EndDay": 27,
+      "ShiftFilter": "Day",
+      "PartnerIds": null,
+      "ActiveDays": null
+    }
+  ]
+}

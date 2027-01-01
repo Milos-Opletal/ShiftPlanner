@@ -1,0 +1,83 @@
+{
+  "ProblemName": "VO1 - Jednoduch\u00E9 pl\u00E1nov\u00E1n\u00ED (Po-\u00DAt)",
+  "DayCount": 2,
+  "StartWeekday": "Monday",
+  "Config": {
+    "Mode": "Unlimited",
+    "SolutionLimit": 10,
+    "TimeoutSeconds": 10,
+    "WorkerCount": 16,
+    "MaxStoredSolutions": 1000,
+    "LogDirectory": null
+  },
+  "Certifications": [],
+  "Doctors": [
+    {
+      "Id": 0,
+      "Name": "Adam",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Barbora",
+      "Email": "",
+      "CertificationIds": [],
+      "Availability": [
+        [
+          "Available",
+          "Available"
+        ],
+        [
+          "Available",
+          "Available"
+        ]
+      ]
+    }
+  ],
+  "DayRequirements": [
+    {
+      "DayShift": {
+        "TotalDoctors": 1,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 1,
+        "RequiredCertifications": {}
+      }
+    },
+    {
+      "DayShift": {
+        "TotalDoctors": 1,
+        "RequiredCertifications": {}
+      },
+      "NightShift": {
+        "TotalDoctors": 1,
+        "RequiredCertifications": {}
+      }
+    }
+  ],
+  "Rules": [
+    {
+      "Type": "MaxOneShiftPerDay",
+      "DoctorId": null,
+      "DoctorIdB": null,
+      "Value": 0,
+      "StartDay": 0,
+      "EndDay": 0,
+      "ShiftFilter": null,
+      "PartnerIds": null,
+      "ActiveDays": null
+    }
+  ]
+}

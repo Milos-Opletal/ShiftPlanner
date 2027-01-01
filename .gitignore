@@ -1,0 +1,14 @@
+# .NET / Rider / Visual Studio
+src/**/bin/
+src/**/obj/
+test/**/bin/
+test/**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+*.log
+logs/
+TestResults/
+settings.json
